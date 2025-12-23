@@ -1,0 +1,1062 @@
+[
+  {
+    "Country": "AFGHANISTAN",
+    "Currency_Code": "AFN"
+  },
+  {
+    "Country": "ALBANIA",
+    "Currency_Code": "ALL"
+  },
+  {
+    "Country": "ALGERIA",
+    "Currency_Code": "DZD"
+  },
+  {
+    "Country": "AMERICAN SAMOA",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "ANDORRA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "ANGOLA",
+    "Currency_Code": "AOA"
+  },
+  {
+    "Country": "ANGUILLA",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "ANTIGUA AND BARBUDA",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "ARGENTINA",
+    "Currency_Code": "ARS"
+  },
+  {
+    "Country": "ARMENIA",
+    "Currency_Code": "AMD"
+  },
+  {
+    "Country": "ARUBA",
+    "Currency_Code": "AWG"
+  },
+  {
+    "Country": "AUSTRALIA",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "AUSTRIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "AZERBAIJAN",
+    "Currency_Code": "AZN"
+  },
+  {
+    "Country": "BAHAMAS (THE)",
+    "Currency_Code": "BSD"
+  },
+  {
+    "Country": "BAHRAIN",
+    "Currency_Code": "BHD"
+  },
+  {
+    "Country": "BANGLADESH",
+    "Currency_Code": "BDT"
+  },
+  {
+    "Country": "BARBADOS",
+    "Currency_Code": "BBD"
+  },
+  {
+    "Country": "BELARUS",
+    "Currency_Code": "BYR"
+  },
+  {
+    "Country": "BELGIUM",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "BELIZE",
+    "Currency_Code": "BZD"
+  },
+  {
+    "Country": "BENIN",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "BERMUDA",
+    "Currency_Code": "BMD"
+  },
+  {
+    "Country": "BHUTAN",
+    "Currency_Code": "BTN"
+  },
+  {
+    "Country": "BHUTAN",
+    "Currency_Code": "INR"
+  },
+  {
+    "Country": "BOLIVIA (PLURINATIONAL STATE OF)",
+    "Currency_Code": "BOB"
+  },
+  {
+    "Country": "BOLIVIA (PLURINATIONAL STATE OF)",
+    "Currency_Code": "BOV"
+  },
+  {
+    "Country": "BONAIRE| SINT EUSTATIUS AND SABA",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "BOSNIA AND HERZEGOVINA",
+    "Currency_Code": "BAM"
+  },
+  {
+    "Country": "BOTSWANA",
+    "Currency_Code": "BWP"
+  },
+  {
+    "Country": "BOUVET ISLAND",
+    "Currency_Code": "NOK"
+  },
+  {
+    "Country": "BRAZIL",
+    "Currency_Code": "BRL"
+  },
+  {
+    "Country": "BRITISH INDIAN OCEAN TERRITORY (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "BRUNEI DARUSSALAM",
+    "Currency_Code": "BND"
+  },
+  {
+    "Country": "BULGARIA",
+    "Currency_Code": "BGN"
+  },
+  {
+    "Country": "BURKINA FASO",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "BURUNDI",
+    "Currency_Code": "BIF"
+  },
+  {
+    "Country": "CABO VERDE",
+    "Currency_Code": "CVE"
+  },
+  {
+    "Country": "CAMBODIA",
+    "Currency_Code": "KHR"
+  },
+  {
+    "Country": "CAMEROON",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "CANADA",
+    "Currency_Code": "CAD"
+  },
+  {
+    "Country": "CAYMAN ISLANDS (THE)",
+    "Currency_Code": "KYD"
+  },
+  {
+    "Country": "CENTRAL AFRICAN REPUBLIC (THE)",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "CHAD",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "CHILE",
+    "Currency_Code": "CLF"
+  },
+  {
+    "Country": "CHILE",
+    "Currency_Code": "CLP"
+  },
+  {
+    "Country": "CHINA",
+    "Currency_Code": "CNY"
+  },
+  {
+    "Country": "CHRISTMAS ISLAND",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "COCOS (KEELING) ISLANDS (THE)",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "COLOMBIA",
+    "Currency_Code": "COP"
+  },
+  {
+    "Country": "COLOMBIA",
+    "Currency_Code": "COU"
+  },
+  {
+    "Country": "COMOROS (THE)",
+    "Currency_Code": "KMF"
+  },
+  {
+    "Country": "CONGO (THE DEMOCRATIC REPUBLIC OF THE)",
+    "Currency_Code": "CDF"
+  },
+  {
+    "Country": "CONGO (THE)",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "COOK ISLANDS (THE)",
+    "Currency_Code": "NZD"
+  },
+  {
+    "Country": "COSTA RICA",
+    "Currency_Code": "CRC"
+  },
+  {
+    "Country": "CROATIA",
+    "Currency_Code": "HRK"
+  },
+  {
+    "Country": "CUBA",
+    "Currency_Code": "CUC"
+  },
+  {
+    "Country": "CUBA",
+    "Currency_Code": "CUP"
+  },
+  {
+    "Country": "CURAÇAO",
+    "Currency_Code": "ANG"
+  },
+  {
+    "Country": "CYPRUS",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "CZECH REPUBLIC (THE)",
+    "Currency_Code": "CZK"
+  },
+  {
+    "Country": "CÔTE D'IVOIRE",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "DENMARK",
+    "Currency_Code": "DKK"
+  },
+  {
+    "Country": "DJIBOUTI",
+    "Currency_Code": "DJF"
+  },
+  {
+    "Country": "DOMINICA",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "DOMINICAN REPUBLIC (THE)",
+    "Currency_Code": "DOP"
+  },
+  {
+    "Country": "ECUADOR",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "EGYPT",
+    "Currency_Code": "EGP"
+  },
+  {
+    "Country": "EL SALVADOR",
+    "Currency_Code": "SVC"
+  },
+  {
+    "Country": "EL SALVADOR",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "EQUATORIAL GUINEA",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "ERITREA",
+    "Currency_Code": "ERN"
+  },
+  {
+    "Country": "ESTONIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "ETHIOPIA",
+    "Currency_Code": "ETB"
+  },
+  {
+    "Country": "EUROPEAN UNION",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "FALKLAND ISLANDS (THE) [MALVINAS]",
+    "Currency_Code": "FKP"
+  },
+  {
+    "Country": "FAROE ISLANDS (THE)",
+    "Currency_Code": "DKK"
+  },
+  {
+    "Country": "FIJI",
+    "Currency_Code": "FJD"
+  },
+  {
+    "Country": "FINLAND",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "FRANCE",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "FRENCH GUIANA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "FRENCH POLYNESIA",
+    "Currency_Code": "XPF"
+  },
+  {
+    "Country": "FRENCH SOUTHERN TERRITORIES (THE)",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "GABON",
+    "Currency_Code": "XAF"
+  },
+  {
+    "Country": "GAMBIA (THE)",
+    "Currency_Code": "GMD"
+  },
+  {
+    "Country": "GEORGIA",
+    "Currency_Code": "GEL"
+  },
+  {
+    "Country": "GERMANY",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "GHANA",
+    "Currency_Code": "GHS"
+  },
+  {
+    "Country": "GIBRALTAR",
+    "Currency_Code": "GIP"
+  },
+  {
+    "Country": "GREECE",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "GREENLAND",
+    "Currency_Code": "DKK"
+  },
+  {
+    "Country": "GRENADA",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "GUADELOUPE",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "GUAM",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "GUATEMALA",
+    "Currency_Code": "GTQ"
+  },
+  {
+    "Country": "GUERNSEY",
+    "Currency_Code": "GBP"
+  },
+  {
+    "Country": "GUINEA",
+    "Currency_Code": "GNF"
+  },
+  {
+    "Country": "GUINEA-BISSAU",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "GUYANA",
+    "Currency_Code": "GYD"
+  },
+  {
+    "Country": "HAITI",
+    "Currency_Code": "HTG"
+  },
+  {
+    "Country": "HAITI",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "HEARD ISLAND AND McDONALD ISLANDS",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "HOLY SEE (THE)",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "HONDURAS",
+    "Currency_Code": "HNL"
+  },
+  {
+    "Country": "HONG KONG",
+    "Currency_Code": "HKD"
+  },
+  {
+    "Country": "HUNGARY",
+    "Currency_Code": "HUF"
+  },
+  {
+    "Country": "ICELAND",
+    "Currency_Code": "ISK"
+  },
+  {
+    "Country": "INDIA",
+    "Currency_Code": "INR"
+  },
+  {
+    "Country": "INDONESIA",
+    "Currency_Code": "IDR"
+  },
+  {
+    "Country": "IRAN (ISLAMIC REPUBLIC OF)",
+    "Currency_Code": "IRR"
+  },
+  {
+    "Country": "IRAQ",
+    "Currency_Code": "IQD"
+  },
+  {
+    "Country": "IRELAND",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "ISLE OF MAN",
+    "Currency_Code": "GBP"
+  },
+  {
+    "Country": "ISRAEL",
+    "Currency_Code": "ILS"
+  },
+  {
+    "Country": "ITALY",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "JAMAICA",
+    "Currency_Code": "JMD"
+  },
+  {
+    "Country": "JAPAN",
+    "Currency_Code": "JPY"
+  },
+  {
+    "Country": "JERSEY",
+    "Currency_Code": "GBP"
+  },
+  {
+    "Country": "JORDAN",
+    "Currency_Code": "JOD"
+  },
+  {
+    "Country": "KAZAKHSTAN",
+    "Currency_Code": "KZT"
+  },
+  {
+    "Country": "KENYA",
+    "Currency_Code": "KES"
+  },
+  {
+    "Country": "KIRIBATI",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "KOREA (THE DEMOCRATIC PEOPLE’S REPUBLIC OF)",
+    "Currency_Code": "KPW"
+  },
+  {
+    "Country": "KOREA (THE REPUBLIC OF)",
+    "Currency_Code": "KRW"
+  },
+  {
+    "Country": "KUWAIT",
+    "Currency_Code": "KWD"
+  },
+  {
+    "Country": "KYRGYZSTAN",
+    "Currency_Code": "KGS"
+  },
+  {
+    "Country": "LAO PEOPLE’S DEMOCRATIC REPUBLIC (THE)",
+    "Currency_Code": "LAK"
+  },
+  {
+    "Country": "LATVIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "LEBANON",
+    "Currency_Code": "LBP"
+  },
+  {
+    "Country": "LESOTHO",
+    "Currency_Code": "LSL"
+  },
+  {
+    "Country": "LESOTHO",
+    "Currency_Code": "ZAR"
+  },
+  {
+    "Country": "LIBERIA",
+    "Currency_Code": "LRD"
+  },
+  {
+    "Country": "LIBYA",
+    "Currency_Code": "LYD"
+  },
+  {
+    "Country": "LIECHTENSTEIN",
+    "Currency_Code": "CHF"
+  },
+  {
+    "Country": "LITHUANIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "LUXEMBOURG",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MACAO",
+    "Currency_Code": "MOP"
+  },
+  {
+    "Country": "MACEDONIA (THE FORMER YUGOSLAV REPUBLIC OF)",
+    "Currency_Code": "MKD"
+  },
+  {
+    "Country": "MADAGASCAR",
+    "Currency_Code": "MGA"
+  },
+  {
+    "Country": "MALAWI",
+    "Currency_Code": "MWK"
+  },
+  {
+    "Country": "MALAYSIA",
+    "Currency_Code": "MYR"
+  },
+  {
+    "Country": "MALDIVES",
+    "Currency_Code": "MVR"
+  },
+  {
+    "Country": "MALI",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "MALTA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MARSHALL ISLANDS (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "MARTINIQUE",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MAURITANIA",
+    "Currency_Code": "MRU"
+  },
+  {
+    "Country": "MAURITIUS",
+    "Currency_Code": "MUR"
+  },
+  {
+    "Country": "MAYOTTE",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MEXICO",
+    "Currency_Code": "MXN"
+  },
+  {
+    "Country": "MEXICO",
+    "Currency_Code": "MXV"
+  },
+  {
+    "Country": "MICRONESIA (FEDERATED STATES OF)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "MOLDOVA (THE REPUBLIC OF)",
+    "Currency_Code": "MDL"
+  },
+  {
+    "Country": "MONACO",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MONGOLIA",
+    "Currency_Code": "MNT"
+  },
+  {
+    "Country": "MONTENEGRO",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "MONTSERRAT",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "MOROCCO",
+    "Currency_Code": "MAD"
+  },
+  {
+    "Country": "MOZAMBIQUE",
+    "Currency_Code": "MZN"
+  },
+  {
+    "Country": "MYANMAR",
+    "Currency_Code": "MMK"
+  },
+  {
+    "Country": "NAMIBIA",
+    "Currency_Code": "NAD"
+  },
+  {
+    "Country": "NAMIBIA",
+    "Currency_Code": "ZAR"
+  },
+  {
+    "Country": "NAURU",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "NEPAL",
+    "Currency_Code": "NPR"
+  },
+  {
+    "Country": "NETHERLANDS (THE)",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "NEW CALEDONIA",
+    "Currency_Code": "XPF"
+  },
+  {
+    "Country": "NEW ZEALAND",
+    "Currency_Code": "NZD"
+  },
+  {
+    "Country": "NICARAGUA",
+    "Currency_Code": "NIO"
+  },
+  {
+    "Country": "NIGER (THE)",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "NIGERIA",
+    "Currency_Code": "NGN"
+  },
+  {
+    "Country": "NIUE",
+    "Currency_Code": "NZD"
+  },
+  {
+    "Country": "NORFOLK ISLAND",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "NORTHERN MARIANA ISLANDS (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "NORWAY",
+    "Currency_Code": "NOK"
+  },
+  {
+    "Country": "OMAN",
+    "Currency_Code": "OMR"
+  },
+  {
+    "Country": "PAKISTAN",
+    "Currency_Code": "PKR"
+  },
+  {
+    "Country": "PALAU",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "PALESTINE",
+    "Currency_Code": "Non"
+  },
+  {
+    "Country": "PANAMA",
+    "Currency_Code": "PAB"
+  },
+  {
+    "Country": "PANAMA",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "PAPUA NEW GUINEA",
+    "Currency_Code": "PGK"
+  },
+  {
+    "Country": "PARAGUAY",
+    "Currency_Code": "PYG"
+  },
+  {
+    "Country": "PERU",
+    "Currency_Code": "PEN"
+  },
+  {
+    "Country": "PHILIPPINES (THE)",
+    "Currency_Code": "PHP"
+  },
+  {
+    "Country": "PITCAIRN",
+    "Currency_Code": "NZD"
+  },
+  {
+    "Country": "POLAND",
+    "Currency_Code": "PLN"
+  },
+  {
+    "Country": "PORTUGAL",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "PUERTO RICO",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "QATAR",
+    "Currency_Code": "QAR"
+  },
+  {
+    "Country": "RÉUNION",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "ROMANIA",
+    "Currency_Code": "RON"
+  },
+  {
+    "Country": "RUSSIAN FEDERATION (THE)",
+    "Currency_Code": "RUB"
+  },
+  {
+    "Country": "RWANDA",
+    "Currency_Code": "RWF"
+  },
+  {
+    "Country": "SAINT BARTHÉLEMY",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SAINT HELENA| ASCENSION AND TRISTAN DA CUNHA",
+    "Currency_Code": "SHP"
+  },
+  {
+    "Country": "SAINT KITTS AND NEVIS",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "SAINT LUCIA",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "SAINT MARTIN (FRENCH PART)",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SAINT PIERRE AND MIQUELON",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SAINT VINCENT AND THE GRENADINES",
+    "Currency_Code": "XCD"
+  },
+  {
+    "Country": "SAMOA",
+    "Currency_Code": "WST"
+  },
+  {
+    "Country": "SAN MARINO",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SAO TOME AND PRINCIPE",
+    "Currency_Code": "STN"
+  },
+  {
+    "Country": "SAUDI ARABIA",
+    "Currency_Code": "SAR"
+  },
+  {
+    "Country": "SENEGAL",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "SERBIA",
+    "Currency_Code": "RSD"
+  },
+  {
+    "Country": "SEYCHELLES",
+    "Currency_Code": "SCR"
+  },
+  {
+    "Country": "SIERRA LEONE",
+    "Currency_Code": "SLL"
+  },
+  {
+    "Country": "SINGAPORE",
+    "Currency_Code": "SGD"
+  },
+  {
+    "Country": "SINT MAARTEN (DUTCH PART)",
+    "Currency_Code": "ANG"
+  },
+  {
+    "Country": "SLOVAKIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SLOVENIA",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SOLOMON ISLANDS",
+    "Currency_Code": "SBD"
+  },
+  {
+    "Country": "SOMALIA",
+    "Currency_Code": "SOS"
+  },
+  {
+    "Country": "SOUTH AFRICA",
+    "Currency_Code": "ZAR"
+  },
+  {
+    "Country": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS",
+    "Currency_Code": "NON"
+  },
+  {
+    "Country": "SOUTH SUDAN",
+    "Currency_Code": "SSP"
+  },
+  {
+    "Country": "SPAIN",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "SRI LANKA",
+    "Currency_Code": "LKR"
+  },
+  {
+    "Country": "SUDAN (THE)",
+    "Currency_Code": "SDG"
+  },
+  {
+    "Country": "SURINAME",
+    "Currency_Code": "SRD"
+  },
+  {
+    "Country": "SVALBARD AND JAN MAYEN",
+    "Currency_Code": "NOK"
+  },
+  {
+    "Country": "SWAZILAND",
+    "Currency_Code": "SZL"
+  },
+  {
+    "Country": "SWEDEN",
+    "Currency_Code": "SEK"
+  },
+  {
+    "Country": "SWITZERLAND",
+    "Currency_Code": "CHE"
+  },
+  {
+    "Country": "SWITZERLAND",
+    "Currency_Code": "CHF"
+  },
+  {
+    "Country": "SWITZERLAND",
+    "Currency_Code": "CHW"
+  },
+  {
+    "Country": "SYRIAN ARAB REPUBLIC",
+    "Currency_Code": "SYP"
+  },
+  {
+    "Country": "TAIWAN (PROVINCE OF CHINA)",
+    "Currency_Code": "TWD"
+  },
+  {
+    "Country": "TAJIKISTAN",
+    "Currency_Code": "TJS"
+  },
+  {
+    "Country": "TANZANIA| UNITED REPUBLIC OF",
+    "Currency_Code": "TZS"
+  },
+  {
+    "Country": "THAILAND",
+    "Currency_Code": "THB"
+  },
+  {
+    "Country": "TIMOR-LESTE",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "TOGO",
+    "Currency_Code": "XOF"
+  },
+  {
+    "Country": "TOKELAU",
+    "Currency_Code": "NZD"
+  },
+  {
+    "Country": "TONGA",
+    "Currency_Code": "TOP"
+  },
+  {
+    "Country": "TRINIDAD AND TOBAGO",
+    "Currency_Code": "TTD"
+  },
+  {
+    "Country": "TUNISIA",
+    "Currency_Code": "TND"
+  },
+  {
+    "Country": "TURKEY",
+    "Currency_Code": "TRY"
+  },
+  {
+    "Country": "TURKMENISTAN",
+    "Currency_Code": "TMT"
+  },
+  {
+    "Country": "TURKS AND CAICOS ISLANDS (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "TUVALU",
+    "Currency_Code": "AUD"
+  },
+  {
+    "Country": "UGANDA",
+    "Currency_Code": "UGX"
+  },
+  {
+    "Country": "UKRAINE",
+    "Currency_Code": "UAH"
+  },
+  {
+    "Country": "UNITED ARAB EMIRATES (THE)",
+    "Currency_Code": "AED"
+  },
+  {
+    "Country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)",
+    "Currency_Code": "GBP"
+  },
+  {
+    "Country": "UNITED STATES MINOR OUTLYING ISLANDS (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "UNITED STATES OF AMERICA (THE)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "UNITED STATES OF AMERICA (THE)",
+    "Currency_Code": "USN"
+  },
+  {
+    "Country": "URUGUAY",
+    "Currency_Code": "UYI"
+  },
+  {
+    "Country": "URUGUAY",
+    "Currency_Code": "UYU"
+  },
+  {
+    "Country": "UZBEKISTAN",
+    "Currency_Code": "UZS"
+  },
+  {
+    "Country": "VANUATU",
+    "Currency_Code": "VUV"
+  },
+  {
+    "Country": "VENEZUELA (BOLIVARIAN REPUBLIC OF)",
+    "Currency_Code": "VEF"
+  },
+  {
+    "Country": "VIET NAM",
+    "Currency_Code": "VND"
+  },
+  {
+    "Country": "VIRGIN ISLANDS (BRITISH)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "VIRGIN ISLANDS (U.S.)",
+    "Currency_Code": "USD"
+  },
+  {
+    "Country": "WALLIS AND FUTUNA",
+    "Currency_Code": "XPF"
+  },
+  {
+    "Country": "WESTERN SAHARA",
+    "Currency_Code": "MAD"
+  },
+  {
+    "Country": "YEMEN",
+    "Currency_Code": "YER"
+  },
+  {
+    "Country": "ZAMBIA",
+    "Currency_Code": "ZMW"
+  },
+  {
+    "Country": "ZIMBABWE",
+    "Currency_Code": "ZWL"
+  },
+  {
+    "Country": "ÅLAND ISLANDS",
+    "Currency_Code": "EUR"
+  },
+  {
+    "Country": "Antarctica",
+    "Currency_Code": "NON"
+  }
+]
